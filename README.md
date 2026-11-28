@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SOLAR SYSTEM CALCULATOR V1
 
 This is a small Python project that calculates the orbital period of planets in our solar system using Kepler's Third Law, sorts them using the bubble sort algorithm, and displays and saves the results with pandas.
@@ -23,3 +24,7 @@ This is a small Python project that calculates the orbital period of planets in 
 - Adding GUI to display the planets 
 - Show an error message for unknown planet names.
 -  
+=======
+# SolarSystemOrbitCalculator
+A Python-based solar system orbit calculator and simulation.
+>>>>>>> 22142368b08faf0fa493db4560ce33219dc97a41
